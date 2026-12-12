@@ -217,7 +217,7 @@
 		(uuid "b1c2d3e4-1111-4aaa-8bbb-000000000022")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/../lib/VEML7700.3dshapes/84592VEML7700.stp"
+	(model "../NosSense.3dshapes/VEML7700-TR.wrl"
 		(offset
 			(xyz 0 0 0)
 		)
@@ -225,7 +225,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -90 0 0)
+			(xyz 0 0 0)
 		)
 	)
 )
