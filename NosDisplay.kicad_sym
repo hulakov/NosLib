@@ -45,22 +45,12 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "32-channel serial-to-parallel converter with 220V open-drain outputs, PLCC-44 (Microchip HV5222PJ-G)"
 			(at 0 0 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/HV5222PG-G/Microchip+Technology/view-part/?ref=eda"
-			(at 73.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 				(hide yes)
 			)
 		)
@@ -74,7 +64,7 @@
 				(hide yes)
 			)
 		)
-		(property "VENDOR" "Microchip"
+		(property "Package" "PLCC-44"
 			(at 76.2 63.5 0)
 			(effects
 				(font
@@ -84,107 +74,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description_1" "32-CHANNEL, W/OPEN DRAIN OUTPUTS, 220V44 PQFP 10x10x2.35mm TRAY | Microchip Technology Inc. HV5222PG-G"
-			(at 73.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "COPYRIGHT" "Copyright (C) 2018 Accelerated Designs. All rights reserved"
-			(at 73.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "PQFP-44 Microchip"
-			(at 76.2 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 83.82 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "BUILT_BY" "EMA_Jessica"
-			(at 76.2 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SOURCELIBRARY" "Microchip_2019-08-23_19"
-			(at 76.2 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/HV5222PG-G/Microchip+Technology/view-part/?ref=snap"
-			(at 73.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "HV5222PG-G"
-			(at 76.2 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=114138&manufacturer=Microchip&part_name=HV5222PG-G&search_term=hv5222"
-			(at 73.66 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 76.2 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER_PART_NUMBER" "HV5222PG-G"
+		(property "MP" "HV5222PJ-G"
 			(at 76.2 63.5 0)
 			(effects
 				(font
