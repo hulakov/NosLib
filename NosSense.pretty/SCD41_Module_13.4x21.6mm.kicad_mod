@@ -1,0 +1,218 @@
+(footprint "SCD41_Module_13.4x21.6mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.81 -4.1 0)
+		(layer "F.SilkS")
+		(uuid "c1534461-4fa7-4cfb-9c5b-9bbbb044224f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SCD41_Module"
+		(at -3.81 21.3 0)
+		(layer "F.Fab")
+		(uuid "1d0f7583-9db0-4fd5-b3a5-d0f46c6d4351")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://sensirion.com/media/documents/48C4B71E/66432D15/Sensirion_CO2_Sensors_SCD4x_Datasheet.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fcc6ed84-6f8e-4fc7-9616-d261dc20505b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Sensirion SCD41 CO2, temperature and humidity module (13.4x21.6 mm board from AliExpress), 1x4 2.54 mm pins GND, VCC, SCL, SDA, 2.4-5.5 V, I2C 0x62, pull-ups on the module. Pin row and sensor position are estimated from the seller photo"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97f4688a-d802-4a15-aa08-965b692f88de")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -10.51 -1.5)
+		(end 2.89 20.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "78354a55-f43a-454d-8ca7-934d994df5c6")
+	)
+	(fp_rect
+		(start -8.86 9)
+		(end 1.24 19.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c485b020-02ab-471a-8ac1-c09ff2dcdd1f")
+	)
+	(fp_text user "SCD41"
+		(at -3.81 14.05 0)
+		(layer "F.Fab")
+		(uuid "daa6c949-bf48-40ed-9603-a145b10d466a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at -3.81 5 0)
+		(layer "F.Fab")
+		(uuid "91a445dc-c731-4640-9fdb-ba6f59437d36")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -10.62 -1.61)
+		(end 3 20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "825e7367-63be-43fc-9968-a49dc0c5b90d")
+	)
+	(fp_line
+		(start -1.5 -2.11)
+		(end 1.5 -2.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d75867b8-1c19-4222-9439-11e5bd6cb004")
+	)
+	(fp_rect
+		(start -10.76 -1.75)
+		(end 3.14 20.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4d1c0f3b-61b9-4fca-90aa-c765f74d8985")
+	)
+	(fp_text user "GND"
+		(at 0 2.65 90)
+		(layer "F.SilkS")
+		(uuid "7cf5b16f-dbc1-4201-9237-5d100049413a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "VCC"
+		(at -2.54 2.65 90)
+		(layer "F.SilkS")
+		(uuid "67bab2a1-e416-432c-8482-dc96f491a119")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SCL"
+		(at -5.08 2.65 90)
+		(layer "F.SilkS")
+		(uuid "d3e35c44-eeca-4c52-a1a4-ae49bbbc66e5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "SDA"
+		(at -7.62 2.65 90)
+		(layer "F.SilkS")
+		(uuid "52afab2c-674c-47e9-8d22-aa44645f5abe")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8f697d0a-e241-4908-8db1-9fa18aa0b6fa")
+	)
+	(pad "2" thru_hole circle
+		(at -2.54 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "627cc578-6a9b-4a6e-b191-6514c677e2e1")
+	)
+	(pad "3" thru_hole circle
+		(at -5.08 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "326b21dd-4d85-4a2f-9e2f-932e6855932e")
+	)
+	(pad "4" thru_hole circle
+		(at -7.62 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dcb75c59-e738-45af-9e3b-46526e6d8178")
+	)
+	(model "${NOSLIB_DIR}/NosSense.3dshapes/SCD41_Module_13.4x21.6mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(embedded_fonts no)
+)
